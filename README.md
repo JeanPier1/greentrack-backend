@@ -1,4 +1,4 @@
-# GreenTrackFrontend
+# GreenTrackBackend
 
 This is the backend for the GreenTrack project. It is written in Java Spring Boot and uses PostgreSQL as a database.
 
